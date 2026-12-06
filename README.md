@@ -8,7 +8,7 @@
   [![npm](https://img.shields.io/badge/npm-10_Packages_(4.8k%2Fmo)-cb3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~kruschdev)
   [![Hugging Face](https://img.shields.io/badge/Hugging_Face-@krush420-ffcc00?style=for-the-badge&logo=huggingface&logoColor=060913)](https://huggingface.co/krush420)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kevin_Ruschman-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevin-saylor-ruschman-1080493a3/)
-  [![X](https://img.shields.io/badge/X-@Kev96790724-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Kev96790724)
+  [![X](https://img.shields.io/badge/X-@kruschdev-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kruschdev)
 
 </div>
 
